@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/university_management_db
+db.username=root
+db.password=
